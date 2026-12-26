@@ -1,11 +1,10 @@
 # RGBlink on GitHub
 
-Welcome to the home of RGBlink's GitHub organization profile and shared
-community resources.
+Welcome to the home of RGBlink on GitHub !
 
 RGBlink develops video processing, switching, streaming and control solutions
 for professional AV, live events and broadcast. This organization is intended
-to help developers, integrators and creators discover resources for working
+to help developers, integrators and creators discover resources for working progamatically
 with RGBlink products.
 
 [RGBlink website](https://www.rgblink.com) ·
@@ -19,13 +18,8 @@ resources. It currently contains:
 
 | Path | Purpose |
 | --- | --- |
-| [`profile/README.md`](profile/README.md) | The landing page for the public RGBlink organization profile. |
-| `README.md` | This introduction to the `.github` repository. |
-
-GitHub displays the profile README on the public organization profile when
-this repository is public. This repository can also hold shared contribution
-guidance, issue templates and other community health files as they are added.
-Individual repositories may provide their own project-specific guidance.
+| [`profile/README.md`](profile/README.md) | The landing page for the RGBlink organization profile. |
+| `README.md` | This introduction to the RGBlink `.github` repository. |
 
 ## Developer resources
 
@@ -51,9 +45,8 @@ For manuals, software, product questions and troubleshooting, visit the
 - [proEvents](https://support.rgblink.com/en/support/proevents) for live events
   and broadcast workflows.
 
-When requesting support, include the product model, firmware version and a
-description of the issue. Do not share passwords, access tokens or other
-sensitive information in public GitHub issues.
+When requesting support at support.rgblink.com (or rgblink.tv/support), use the chat for the initial request, and then create a a support ticket if needed, including the product model, firmware version and a
+description of the issue or request. Product and operational support issues are not responded to here in Github.
 
 ## Contributing
 
